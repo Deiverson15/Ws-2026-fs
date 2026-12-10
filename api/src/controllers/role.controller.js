@@ -56,3 +56,4 @@ export async function activate(req, res) {
 export async function deactivate(req, res) {
   return setRoleActive(req, res, false);
 }
+
